@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install -g pnpm)",
+      "PowerShell(pnpm --version)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\claude-cli-nodejs\" | Select-Object -First 10)",
+      "Bash(npm --version)",
+      "PowerShell($node = \"C:\\\\Program Files\\\\nodejs\\\\node.exe\"; $npm = \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\"; & $node --version; & $npm --version)"
+    ]
+  }
+}
